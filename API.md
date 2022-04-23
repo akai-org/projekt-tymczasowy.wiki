@@ -14,6 +14,18 @@ Login: "zapps", haslo: "admin"
 {"token": "<token>"}
 ```
 
+```js
+fetch(url, {
+  method: 'POST',
+  headers: {
+    'Accept': 'application/json, text/plain, */*',
+    'Content-Type': 'application/json'
+  },
+  body: JSON.stringify({username: 'zapps', password: 'admin'})
+}).then(res => res.json())
+  .then(res => console.log(res));
+```
+
 
 ## Lista zbiórek
 #### GET /api/v1/fundraisers
