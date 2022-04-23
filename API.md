@@ -4,7 +4,7 @@ Autoryzacja przez Authorization: Bearer \<klucz\> luuuuub **zostawić puste** to
 
 ## Logowanie
 #### POST /api/v1/login
-Login: "michal", haslo: "admin"
+Login: "zapps", haslo: "admin"
 #### Ciało zapytania
 ```json
 {"username": "login", "password": "haslo"}
