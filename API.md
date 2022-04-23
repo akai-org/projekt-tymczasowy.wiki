@@ -13,3 +13,10 @@ Do podglądu: https://jsonformatter.org/
 ```json
 {"success":true,"products":[{"category_id":1,"name":"Artykuły medyczne","products":[{"product_id":4,"name":"Leki","carbon_footprint":null},{"product_id":5,"name":"Apteczki","carbon_footprint":null},{"product_id":6,"name":"Pierwsza pomoc","carbon_footprint":null}]},{"category_id":2,"name":"Ubrania","products":[{"product_id":7,"name":"Kurtki, płaszcze","carbon_footprint":100},{"product_id":8,"name":"Bluzki, bluzy","carbon_footprint":70},{"product_id":9,"name":"Buty","carbon_footprint":60}]},{"category_id":3,"name":"Jedzenie","products":[{"product_id":10,"name":"Konserwy","carbon_footprint":10},{"product_id":11,"name":"Kasza, ryż, makaron","carbon_footprint":5}]}]}
 ```
+
+### Lista nagród
+#### GET /api/v1/rewards
+##### Przykładowa odpowiedź
+```json
+{"success":true,"rewards":[{"reward_id":1,"name":"Bilet 1-dniowy MPK Poznań","description":"Dostaniesz na pocztę bilet 1-dniowy, aktywny od momentu wykorzystania nagrody.","active":1,"created_on":"2022-04-23 10:57:40","points_cost":200,"one_per_user":0}]}
+```
