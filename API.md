@@ -1,8 +1,15 @@
 Do podglądu: https://jsonformatter.org/
 
-### Lista zbiórek: GET /api/v1/fundraisers
-
+### Lista zbiórek
+#### GET /api/v1/fundraisers
 ##### Przykładowa odpowiedź
 ```json
 {"success":true,"fundraisers":[{"fundraiser_id":1,"active":1,"creator_id":3,"created_on":"2022-04-23 10:04:09","name":"Zbiórka dla uchodźców","description":"Opis zbiórki","photo_url":null,"latitude":null,"longitude":null,"city":"Poznań","street":"Murawa 12/18b","postcode":"61-655","finish_date":"2022-08-24","current_quantity":14,"required_quantity":610,"requirements":[{"fundraiser_id":1,"product_id":5,"required_quantity":null,"current_quantity":0,"priority":2,"product_name":"Apteczki","category_name":"Artykuły medyczne","category_id":1},{"fundraiser_id":1,"product_id":7,"required_quantity":10,"current_quantity":2,"priority":1,"product_name":"Kurtki, płaszcze","category_name":"Ubrania","category_id":2},{"fundraiser_id":1,"product_id":10,"required_quantity":500,"current_quantity":8,"priority":3,"product_name":"Konserwy","category_name":"Jedzenie","category_id":3},{"fundraiser_id":1,"product_id":11,"required_quantity":100,"current_quantity":4,"priority":2,"product_name":"Kasza, ryż, makaron","category_name":"Jedzenie","category_id":3}],"categories":[{"category_name":"Artykuły medyczne","priority":2,"category_id":1,"required_quantity":null,"current_quantity":0},{"category_name":"Ubrania","priority":1,"category_id":2,"required_quantity":10,"current_quantity":2},{"category_name":"Jedzenie","priority":3,"category_id":3,"required_quantity":500,"current_quantity":12}]}]}
+```
+
+### Lista produktów i kategorii
+#### GET /api/v1/products
+##### Przykładowa odpowiedź
+```json
+{"success":true,"products":[{"category_id":1,"name":"Artykuły medyczne","products":[{"product_id":4,"name":"Leki","carbon_footprint":null},{"product_id":5,"name":"Apteczki","carbon_footprint":null},{"product_id":6,"name":"Pierwsza pomoc","carbon_footprint":null}]},{"category_id":2,"name":"Ubrania","products":[{"product_id":7,"name":"Kurtki, płaszcze","carbon_footprint":100},{"product_id":8,"name":"Bluzki, bluzy","carbon_footprint":70},{"product_id":9,"name":"Buty","carbon_footprint":60}]},{"category_id":3,"name":"Jedzenie","products":[{"product_id":10,"name":"Konserwy","carbon_footprint":10},{"product_id":11,"name":"Kasza, ryż, makaron","carbon_footprint":5}]}]}
 ```
