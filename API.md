@@ -1,5 +1,20 @@
 Do podglądu: https://jsonformatter.org/
 
+Autoryzacja przez Authorization: Bearer \<klucz\> luuuuub **zostawić puste** to zaloguje użytkownika o ID 1 i username "michal"
+
+### Logowanie
+#### POST /api/v1/login
+Login: "michal", haslo: "admin"
+#### Ciało zapytania
+```json
+{"username": "login", "password": "haslo"}
+```
+##### Przykładowa odpowiedź
+```json
+{"token": "<token>"}
+```
+
+
 ### Lista zbiórek
 #### GET /api/v1/fundraisers
 ##### Przykładowa odpowiedź
