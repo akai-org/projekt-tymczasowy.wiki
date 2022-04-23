@@ -70,3 +70,16 @@ Wszystko potrzebne do dashboardu włącznie z listą dostępnych bonów
 ```js
 {"success":true}
 ```
+
+
+## Odbieranie nagród
+#### POST /api/v1/rewards/[ID nagrody]/redeem
+
+##### Przykładowa odpowiedź
+```js
+{"success":true}
+```
+
+lub wyrzuci 418 jak nie masz punktow
+
+lub 400 jak cos innego nie tak
