@@ -59,7 +59,7 @@ Wszystko potrzebne do dashboardu włącznie z listą dostępnych bonów
 #### POST /api/v1/fundraisers/[ID zbiorki]/subscribe
 
 ##### Przykładowa odpowiedź
-```json
+```js
 {"success":true}
 ```
 
@@ -67,6 +67,6 @@ Wszystko potrzebne do dashboardu włącznie z listą dostępnych bonów
 #### POST /api/v1/fundraisers/[ID zbiorki]/subscribe
 
 ##### Przykładowa odpowiedź
-```json
+```js
 {"success":true}
 ```
