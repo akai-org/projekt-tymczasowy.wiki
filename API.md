@@ -64,7 +64,7 @@ Wszystko potrzebne do dashboardu włącznie z listą dostępnych bonów
 ```
 
 ## Odsubskrybowanie zbiórki
-#### POST /api/v1/fundraisers/[ID zbiorki]/subscribe
+#### POST /api/v1/fundraisers/[ID zbiorki]/unsubscribe
 
 ##### Przykładowa odpowiedź
 ```js
